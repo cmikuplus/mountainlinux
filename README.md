@@ -2,17 +2,15 @@
 # Mountain Linux (Ural) 🏔️
 
 > Ultra-lightweight Alpine Linux-based distribution for legacy hardware · Ультралёгкий дистрибутив на базе Alpine Linux для старого железа
+>
+> minimum requirements        Recommended requirements
+>  225mb of RAM                    512mb of RAM
+>  2GB of Disk for system.    4GB of Disk for system and utilites
 
 [English](#english) · [Русский](#русский) · [Polski](#polski) · [Deutsch](#deutsch) · [Español](#español) · [Français](#français)
 
-    /              Mountain Linux 1.0 (Ural)
-   /  \    /\       CLI-first + Fluxbox + PCManFM + xfce4-panel
-  /    \  /  \
- /  /\  \/    \     Base: Alpine Linux · Low RAM footprint
-/  /  \ /      \    Status: Active development
-  /    V   /\   \   Website: [https://cmikuplus.github.io/mountainlinux](https://cmikuplus.github.io/mountainlinux)
- /        /  \___\
-
+ (https://cmikuplus.github.io/mountainlinux)
+and visit our website!
 ---
 
 ## English
