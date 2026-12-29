@@ -10,10 +10,15 @@
 and visit our website!
 ---
 
-| minimum requirements | Recommended requirements |
+| Minimum requirements | Recommended requirements |
 | :--- | :--- |
-| **225mb of RAM**     |   **512mb of RAM** |
-| **2GB of Disk for system.** |  **4GB of Disk for system and utilites** |
+| **225mb of RAM** | **512mb of RAM** |
+| **2GB of Disk for system.** | **4GB of Disk for system and utilites** |
+| Intel: Pentium 4 (64-bit), Celeron D, Core 2 Duo (Without desktop) | Intel: Core 2 Duo, Pentium G, Celeron G, Atom (x86_64) (Without desktop) |
+| AMD: Sempron 64, Athlon 64, OLD Turion (Without desktop) | AMD: Athlon II X2, Phenom II X2, Athlon 3000G (Without desktop) |
+| Intel: Core 2 Duo, Pentium Dual-Core (with desktop) | Intel: Core 2 Duo (E8400+), Pentium G, Core i3/i5 (with desktop) |
+| AMD: Athlon 64 X2, Athlon II X2, Sempron/Athlon 64 (with desktop) | AMD: Athlon II X4, Phenom II X4, FX, Ryzen 3 (with desktop) |
+
 
 ## English
 
