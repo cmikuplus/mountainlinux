@@ -11,8 +11,9 @@ and visit our website!
 ---
 
 | minimum requirements | Recommended requirements |
-| 225mb of RAM         |   512mb of RAM |
-| 2GB of Disk for system.|  4GB of Disk for system and utilites |
+| :--- | :--- |
+| **225mb of RAM**     |   **512mb of RAM** |
+| **2GB of Disk for system.** |  **4GB of Disk for system and utilites** |
 
 ## English
 
